@@ -1,3 +1,7 @@
+![make.fun](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)
+![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/poxiao304-ops/skid-storm-kart/rank.svg)
+![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/poxiao304-ops/skid-storm-kart/reward.svg)
+
 # SKID STORM
 
 An offline, single-file arcade kart racer built for the [make.fun — Make the best kart racer game](https://make.fun/bounty/best-kart-racer-game-20261222-1600) bounty.
